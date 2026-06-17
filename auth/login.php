@@ -45,3 +45,79 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 
 }
 ?>
+
+<?php require_once '../includes/header.php'; ?>
+
+<div class="container py-5">
+
+<div class="row justify-content-center">
+
+<div class="col-md-5">
+
+<div class="card shadow border-0 rounded-4">
+
+<div class="card-body p-4">
+
+<h2 class="text-center mb-4">
+
+Masuk ke An-NaHL
+
+</h2>
+
+<?php if($error): ?>
+
+<div class="alert alert-danger">
+
+<?= $error ?>
+
+</div>
+
+<?php endif; ?>
+
+<form method="POST">
+
+<div class="mb-3">
+
+<label>Username</label>
+
+<input
+type="text"
+name="username"
+class="form-control"
+required>
+
+</div>
+
+<div class="mb-3">
+
+<label>Password</label>
+
+<input
+type="password"
+name="password"
+class="form-control"
+required>
+
+</div>
+
+<button
+type="submit"
+class="btn btn-annahl w-100">
+
+Login
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<?php require_once '../includes/footer.php'; ?>

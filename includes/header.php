@@ -85,12 +85,60 @@ id="navbarMain">
 
 <li class="nav-item ms-lg-3">
 
-<a href="#"
+<?php if(isset($_SESSION['user_id'])): ?>
+
+<div class="dropdown">
+
+<button
+class="btn btn-outline-annahl dropdown-toggle"
+type="button"
+data-bs-toggle="dropdown">
+
+<?= htmlspecialchars($_SESSION['nama_pemesan']) ?>
+
+</button>
+
+<ul class="dropdown-menu dropdown-menu-end">
+
+<?php if($_SESSION['role'] === 'admin'): ?>
+
+<li>
+<a
+class="dropdown-item"
+href="/jp-annahl/admin/dashboard.php">
+
+Dashboard
+
+</a>
+</li>
+
+<?php endif; ?>
+
+<li>
+<a
+class="dropdown-item"
+href="/jp-annahl/auth/logout.php">
+
+Logout
+
+</a>
+</li>
+
+</ul>
+
+</div>
+
+<?php else: ?>
+
+<a
+href="/jp-annahl/auth/login.php"
 class="btn btn-outline-annahl">
 
 Masuk
 
 </a>
+
+<?php endif; ?>
 
 </li>
 
