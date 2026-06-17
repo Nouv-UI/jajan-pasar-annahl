@@ -1,0 +1,146 @@
+:root {
+
+    --brand-primary: #7A1A1A;
+    --background-main: #FEFBF4;
+    --footer-bg: #1B2433;
+    --body-text: #333333;
+    --card-bg: #FFFFFF;
+    --navbar-bg: #FFF9DB;
+
+}
+
+body {
+
+    font-family: 'Poppins', sans-serif;
+    background: var(--background-main);
+    color: var(--body-text);
+
+}
+
+.main-header {
+
+    padding-top: 20px;
+
+}
+
+.annahl-navbar {
+
+    background: var(--navbar-bg);
+
+    border-radius: 9999px;
+
+    padding: 12px 24px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .05);
+
+}
+
+.logo-annahl {
+
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+
+}
+
+.brand-text {
+
+    font-size: 1.25rem;
+    font-weight: 700;
+
+    color: var(--brand-primary);
+
+}
+
+.nav-link {
+
+    color: var(--brand-primary);
+    font-weight: 500;
+
+}
+
+.btn-annahl {
+
+    background: var(--brand-primary);
+    color: white;
+
+    border-radius: 9999px;
+
+    padding: 12px 24px;
+
+}
+
+.btn-outline-annahl {
+
+    border: 1px solid var(--brand-primary);
+
+    color: var(--brand-primary);
+
+    border-radius: 9999px;
+
+}
+
+.hero {
+
+    padding: 100px 0;
+
+}
+
+.hero-title {
+
+    font-size: 3rem;
+    font-weight: 700;
+
+    color: var(--brand-primary);
+
+}
+
+.hero-description {
+
+    margin-top: 20px;
+    margin-bottom: 30px;
+
+}
+
+.product-card {
+
+    background: white;
+
+    border: none;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, .03);
+
+    overflow: hidden;
+
+    height: 100%;
+
+}
+
+.footer-annahl {
+
+    margin-top: 120px;
+
+    background: var(--footer-bg);
+
+    color: white;
+
+    padding: 80px 0;
+
+}
+
+.footer-links {
+
+    list-style: none;
+    padding: 0;
+
+}
+
+.footer-links a {
+
+    text-decoration: none;
+    color: white;
+
+}
